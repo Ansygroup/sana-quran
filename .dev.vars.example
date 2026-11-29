@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local dev (never commit .dev.vars). All optional; none are set on the live Worker.
+CRON_SECRET=
+GOOGLE_SITE_VERIFICATION=
+INDEXNOW_KEY=
+SITE_URL=
