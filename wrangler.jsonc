@@ -1,0 +1,14 @@
+{
+  // Matches the live Worker "sana-quran" (version 4, deployed 2026-11-26 00:38 UTC via wrangler), read 2026-11-29.
+  // The live bundle was built from a cf/ build step (cf/dist/worker.js) that is NOT in the GitHub repo.
+  // It wraps repo server.js and inlines data/*.json, data/quran-uthmani.txt and data/sw.js; public/ is served as static assets.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sana-quran",
+  "main": "cf/dist/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": { "directory": "./public", "binding": "ASSETS" }
+  // No env vars/secrets are set on live. server.js optionally reads: CRON_SECRET, GOOGLE_SITE_VERIFICATION, INDEXNOW_KEY, SITE_URL
+}
